@@ -1,0 +1,71 @@
+
+        body {  
+                background-color:blue;
+                display: flex;
+                flex-direction: column; /* Coloca os itens um abaixo do outro (título/container) */
+                align-items: center;    /* Centraliza horizontalmente */
+                justify-content: center; /* Centraliza verticalmente se houver altura */
+                min-height: 100vh;      /* Garante que o corpo ocupe toda a altura da tela */
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: #f3ebf1;
+                gap:20px;
+                
+            }
+
+
+        .col1 { background-color:#ebc0e2; 
+                border: 3px solid #5f0851; 
+                padding: 15px; border-radius: 8px; 
+                width: 300px; }
+        .col { 
+                background-color:#ebc0e2;
+                border: 3px solid #5f0851;
+                padding: 15px; 
+                border-radius: 8px; 
+                width: 300px; }
+
+        input { 
+            width: 92%;
+            padding: 12px;
+            margin-bottom: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        input:focus {
+            border-color: #5744ad; /* Um roxo elegante */
+}
+        
+        #visor { padding: 10px; border:10px; background-color:rgba(255, 255, 255, 0.055);margin-top: 20px; border-top: 2px solid #000; padding-top: 10px; }
+    
+        button{
+            width: 100%;
+            padding: 12px;
+            background-color: #8e44ad;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;}
+
+        button:hover {
+            background-color: #4d0c5a;
+}
+   
+        .botaoexcel{
+            background-color: #796776; 
+            color: white;
+            border-radius: 8px;
+            width: 30%;
+    }
+
+        h3{
+            color: #333;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+    }
+    
+
