@@ -14,18 +14,20 @@ async function salvar() {
         servico: document.getElementById('servico').value
     };
 
-    try {
+        if (campoCliente === "") {
+            alert("Preencha os campos para adicionar.");
+            return;
+    }
+        try {
         // Envio 'cego' para evitar o erro de CORS mostrado nas suas imagens
-        await fetch(URL_API, {
+            await fetch(URL_API, {
             method: 'POST',
             mode: 'no-cors', 
             body: JSON.stringify(dados)
         });
 
-        if (campoCliente === "") {
-        alert("Digite um nome para consultar.");
-        return;
-    }
+    
+        
         // 2. O SEGREDO: Limpar logo após o envio bem-sucedido
         alert("Registrado com sucesso!");
         
