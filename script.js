@@ -14,7 +14,7 @@ async function salvar() {
         servico: document.getElementById('servico').value
     };
 
-        if (campoCliente === "") {
+        if (dados.cliente.trim() === "") {
             alert("Preencha os campos para adicionar.");
             return;
     }
@@ -25,7 +25,6 @@ async function salvar() {
             mode: 'no-cors', 
             body: JSON.stringify(dados)
         });
-
     
         
         // 2. O SEGREDO: Limpar logo após o envio bem-sucedido
